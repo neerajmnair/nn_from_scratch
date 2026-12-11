@@ -9,17 +9,4 @@ To build a neural network that classifies breast tumours as malignant or benign 
 
 The project implements a two-layer neural network:
 
-Input Layer (30 neurons)
-        |
-        v
-Hidden Layer (16 neurons)
-        |
-      ReLU
-        |
-        v
-Output Layer (1 neuron)
-        |
-     Sigmoid
-        |
-        v
-Prediction (0 or 1)
+Input Layer (30 neurons)-> Hidden Layer (16 neurons) - ReLU ->Output Layer (1 neuron)- Sigmoid -> Prediction (0 or 1)
